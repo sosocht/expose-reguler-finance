@@ -1,0 +1,135 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Réguler la finance : textes de l'oral</title>
+<style>
+html,body{margin:0;height:100%;background:#1c1c1e;color:#d6d2c9;color-scheme:dark}
+main{display:flex;height:100vh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory}
+section{flex:0 0 100vw;height:100vh;overflow-y:auto;scroll-snap-align:start;box-sizing:border-box;padding:6vh 6vw}
+article{max-width:34em;margin:0 auto;font:400 var(--fs,clamp(40px,4vw,64px))/1.5 Charter,"Iowan Old Style","Palatino Linotype",Georgia,serif}
+h1{font:700 1.5em/1.2 Charter,"Iowan Old Style",Georgia,serif;margin:0 0 .7em}
+p{margin:0 0 1em}
+b{font-weight:700}
+article{outline:none;caret-color:#d6d2c9}
+img.slide{display:block;width:100%;max-width:34em;margin:1.5em auto 6vh;border-radius:8px;user-select:none;-webkit-user-select:none}
+::selection{background:#4a4a52}
+p{position:relative}
+.btn{position:absolute;left:-2.4em;top:.25em;width:1.9em;height:1.9em;display:flex;align-items:center;justify-content:center;font:600 .5em/1 system-ui,sans-serif;color:#8d8a83;background:#26262a;border-radius:.5em;cursor:pointer;user-select:none;-webkit-user-select:none}
+.btn.on{background:#3a3a40;color:#d6d2c9}
+.tr{display:block;margin:.2em 0 1.2em;padding-left:.8em;border-left:2px solid #4a4a52;color:#a39f96;font-style:italic;user-select:none;-webkit-user-select:none}
+.tr div{margin:0 0 .35em}
+section.duo{display:grid;grid-template-columns:var(--w,38vw) 14px minmax(0,1fr);gap:0;align-items:start;padding:3vh 1.2vw 3vh 1.2vw}
+section.duo .col{position:sticky;top:0}
+section.duo .col img{display:block;width:100%;height:auto;border-radius:8px;user-select:none;-webkit-user-select:none;-webkit-user-drag:none}
+section.duo .sep{position:sticky;top:0;height:94vh;cursor:col-resize;touch-action:none;display:flex;justify-content:center}
+section.duo .sep::before{content:"";width:3px;height:100%;background:#4a4a52;border-radius:2px;transition:background .15s,width .15s}
+section.duo .sep:hover::before,section.duo .sep.on::before{background:#8d8a83;width:5px}
+section.duo article{margin:0;max-width:none;padding:0 1.5vw}
+body.drag{cursor:col-resize;user-select:none;-webkit-user-select:none}
+
+.stage{position:relative}
+.stage img{cursor:pointer}
+.nav{position:absolute;top:50%;width:2.6em;height:2.6em;margin-top:-1.3em;border:0;border-radius:50%;background:rgba(28,28,30,.72);color:#d6d2c9;font-size:18px;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.nav{opacity:.7;transition:opacity .15s}.nav:hover{opacity:1;background:rgba(58,58,64,.92)}
+section.duo.fin{--w:40vw}
+.sl{margin:1.4em 0 .5em;color:#c8ee4a;font-size:.62em;letter-spacing:.02em;cursor:pointer}
+.sl:first-of-type{margin-top:0}
+.pass{color:#8d8a83;font-style:italic}
+.nav svg{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.nav.prev{left:.6em}.nav.next{right:.6em}
+.chrono{flex-wrap:wrap;display:flex;align-items:center;gap:14px;margin-top:2vh;padding:0 4px}
+.chrono span{flex:1;font:700 clamp(40px,4.6vw,72px)/1 ui-monospace,Menlo,monospace;font-variant-numeric:tabular-nums;color:#d6d2c9;user-select:none}
+.chrono span.run{color:#c8ee4a}
+.chrono button{font:600 17px system-ui,sans-serif;padding:.7em 1.3em;border:0;border-radius:.6em;background:#3a3a40;color:#d6d2c9;cursor:pointer}
+.chrono button:hover{background:#4a4a52}
+.bar{position:relative;flex:0 0 100%;height:8px;margin-top:6px;border-radius:4px;background:#3a3a40}.bar i{display:block;height:100%;width:0;border-radius:4px;background:#c8ee4a}.bar i.over{background:#ff9a3c}.bar b{position:absolute;right:0;top:12px;font:600 14px system-ui,sans-serif;color:#8d8a83}
+button.go.on{background:#c8ee4a;color:#1c1c1e}
+.taille{display:flex;gap:6px;align-items:center;margin-top:2.5vh;padding:0 4px}
+.taille button{font:700 18px system-ui,sans-serif;width:44px;height:40px;border:0;border-radius:9px;background:#3a3a40;color:#d6d2c9;cursor:pointer}
+.taille button:hover{background:#4a4a52}
+.taille span{font:600 15px system-ui,sans-serif;color:#8d8a83;min-width:46px;text-align:center}
+</style></head><body><main id="m"><section lang="fr" class="duo fin"><div class="col"><div class="stage" data-imgs="textes-oraux/fin-01.jpg,textes-oraux/fin-03.jpg,textes-oraux/fin-05.jpg,textes-oraux/fin-07.jpg,textes-oraux/fin-09.jpg,textes-oraux/fin-11.jpg,textes-oraux/fin-13.jpg,textes-oraux/fin-15.jpg"><img src="textes-oraux/fin-01.jpg" alt=""><button class="nav prev" aria-label="Slide précédente"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="nav next" aria-label="Slide suivante"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div><div class="chrono" data-cible="240"><span>0:00</span><button class="go">Démarrer</button><button class="rs">Reset</button><div class="bar"><i></i><b>4:00</b></div></div></div><div class="sep"></div><article data-k="textes-oraux-fin-sofian"><h1>Finance Sofian</h1><p class="sl" data-i="0"><b>Slide 1 · Réguler la finance</b></p><p>Bonjour à tous. Aujourd'hui, nous allons vous présenter le dernier chapitre du cours, la régulation de la finance.</p><p>Romane va vous présenter notre problématique.</p><p class="sl" data-i="1"><b>Slide 3 · Pourquoi réguler les banques</b></p><p>Pourquoi réguler les banques ?</p><p>Banque ≠ entreprise.<br>3 raisons :</p><p>• D'abord, l'asymétrie d'information : le client ne voit ni les crédits ni les pertes de sa banque (vu en séance 1).</p><p>• Ensuite, l'aléa moral : une banque trop grosse pour tomber sait que l'État la sauvera, donc elle peut et prend plus de risques.</p><p>• Enfin, l'externalité : cad que quand une banque tombe, ce sont des pers qui n'ont rien décidé qui paient.</p><p>La crise de 2008 le montre : les États européens ont autorisé 1 459 milliards d'euros pour remettre du capital dans les banques, et 3 659 milliards pour leur prêter de l'argent ou garantir leurs dettes. Ce sont des montants autorisés, pas tous dépensés. Aux États-Unis, le PIB a reculé de 4,3 %. Ce sont les contribuables qui ont payé : c'est l'externalité.</p><p>Ces crises se propagent d'une banque à l'autre : Romane vous explique comment.</p><p class="sl" data-i="2"><b>Slide 5 · Qui régule : trois niveaux</b></p><p>Qui régule ?<br>Il y a 3 niveaux.</p><p>Dans le monde, le Comité de Bâle écrit les normes mais n'a aucun pouvoir de loi, ce sont les pays qui les reprennent. Et le FSB qui coordonne ces dernières.</p><p>En Europe :<br>1) BCE surveille les 109 plus grandes banques de la Z EU.<br>2) CRU organise la fermeture d'une banque en faillite, 3) et l'ABE écrit des règles communes.</p><p>En France, l'ACPR contrôle les banques, l'AMF surveille les marchés, le HCSF surveille le système entier.</p><p>CCL : Le monde fixe les règles, l'Europe et la France les appliquent.</p><p>Romane va vous montrer comment ces autorités regardent les banques.</p><p class="sl" data-i="3"><b>Slide 7 · Les fonds propres : le coussin contre les pertes</b></p><p>Les fonds propres : le coussin contre les pertes</p><p>Fonds propres = argent non emprunté (actionnaires + bénéfices mis en réserve).</p><p>Comme l'apport dans un crédit immobilier : il est touché en premier.</p><p>Exemple théorique : 93 de dettes + 7 de fonds propres = 100.</p><p>• Dans un premier cas, la banque perd 5 : il lui reste 2, les clients ne sont pas touchés → la banque tient.</p><p>• Dans un second cas, elle perd 10 : les 7 sont avalés, et 3 retombent sur les créanciers → faillite.</p><p>Donc : plus de fonds propres = plus de pertes encaissées sans toucher les clients. Chiffres choisis pour l'illustration.</p><p>Combien le régulateur impose-t-il ? Romane.</p><p class="sl" data-i="4"><b>Slide 9 · La liquidité : tenir quand tout le monde retire</b></p><p>La liquidité : tenir quand tout le monde retire</p><p>Solide ≠ liquide.</p><p>• D'un côté, la solvabilité : avoir plus d'actifs que de dettes.</p><p>• De l'autre, la liquidité : pouvoir payer les retraits tout de suite.</p><p>→ Une banque solide peut tomber si tout le monde retire en même temps.</p><p>Le lien avec Bâle III : avant 2008, les règles ne regardaient que la solidité. 2008 a montré que des banques tombent aussi faute de liquidité, donc Bâle III ajoute 2 ratios :</p><p>• Premièrement, le LCR (Liquidity Coverage Ratio) : tenir 30 jours de crise brutale avec des actifs faciles à vendre, par exemple des titres d'État.</p><p>• Deuxièmement, le NSFR (Net Stable Funding Ratio) : ne pas financer un crédit long avec de l'argent qui peut partir demain (horizon d'un an).</p><p>Pour les deux, le minimum est de 100 %, cad que la banque doit avoir au moins autant que ce dont elle pourrait avoir besoin.</p><p>Minimum : 100 %.<br>Juin 2026 : Banques de l'UE: 158,5 % (LCR) et 125,7 % (NSFR).</p><p>Voyons ce que ces règles ont changé depuis 2008 : Romane.</p><p class="sl" data-i="5"><b>Slide 11 · Mars 2023 : le test grandeur nature</b></p><p>Mars 2023 : le test grandeur nature</p><p>4 banques, moins de 2 mois :</p><p>• D'abord, le 10 mars : Silicon Valley Bank fermée, 209 milliards de dollars d'actifs.</p><p>• Puis, le 12 mars : Signature Bank fermée à son tour.</p><p>• Ensuite, le 19 mars : Credit Suisse rachetée en urgence par UBS pour 3 milliards de francs suisses</p><p>• Enfin, le 1er mai : First Republic reprise par JPMorgan.</p><p>Pour le Comité de Bâle, c'est la pire tension bancaire depuis 2008.</p><p>Question : Bâle III existait, alors pourquoi ces banques sont-elles tombées ? Romane.</p><p>Bâle III existait pourtant : pourquoi ces banques sont-elles tombées ?</p><p>Romane vous explique ce que les règles ne couvraient pas.</p><p class="sl" data-i="6"><b>Slide 13 · Une mise en œuvre à plusieurs vitesses</b></p><p>Bâle III finalisé : prévu partout le 1er janvier 2023, toujours pas terminé fin 2026.</p><p>Ensuite, l'UE : CRR3 (loi faisant rentrer bale 3 ds l'UE) appliqué depuis 2025, mais le risque de marché est reporté à 2027.</p><p>• Ensuite, les États-Unis : la règle finale est encore à l'examen.</p><p>• Enfin, la Suisse : après Credit Suisse, débat sur le capital d'UBS.</p><p>À retenir : la régulation ne protège que si tout le monde l'applique.</p><p>Romane va conclure sur notre réponse. La régulation ne protège que si tout le monde l'applique.</p><p class="sl" data-i="7"><b>Slide 15 · Sources</b></p><p>Les chiffres viennent de documents officiels, consultés le 20 novembre 2026. Nous avons utilisé Claude pour chercher et recouper les sources, et chaque chiffre a été relu dans le document d'origine.</p><p class="pass">Romane, pour terminer.</p></article></section><section lang="fr" class="duo fin"><div class="col"><div class="stage" data-imgs="textes-oraux/fin-02.jpg,textes-oraux/fin-04.jpg,textes-oraux/fin-06.jpg,textes-oraux/fin-08.jpg,textes-oraux/fin-10.jpg,textes-oraux/fin-12.jpg,textes-oraux/fin-14.jpg,textes-oraux/fin-16.jpg"><img src="textes-oraux/fin-02.jpg" alt=""><button class="nav prev" aria-label="Slide précédente"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="nav next" aria-label="Slide suivante"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div><div class="chrono" data-cible="345"><span>0:00</span><button class="go">Démarrer</button><button class="rs">Reset</button><div class="bar"><i></i><b>5:45</b></div></div></div><div class="sep"></div><article data-k="textes-oraux-fin-romane"><h1>Finance Romane</h1><p class="sl" data-i="0"><b>Slide 2 · Sommaire</b></p><p>Notre question : les règles imposées aux banques protègent-elles réellement l'économie ? Nous verrons pourquoi il faut réguler, puis qui régule et avec quels outils. La crise de 2023 servira de test à ces règles. Nous conclurons sur ce qu'elles protègent, et ce qu'elles ne protègent pas.</p><p class="pass">Sofian commence par la première question : pourquoi réguler ?</p><p class="sl" data-i="1"><b>Slide 4 · Le risque systémique</b></p><p>Le risque systémique, c'est l'effet domino : la difficulté d'une banque se propage à tout le système, par trois chemins.</p><p>L'interconnexion : les banques se prêtent entre elles, donc quand l'une ne rembourse plus, ses prêteurs perdent à leur tour. La panique : au moindre doute, les déposants retirent tout, et même une banque saine ne peut pas payer tout le monde, car les dépôts sont prêtés. Les ventes forcées : les banques bradent leurs actifs et font baisser les prix pour toutes les autres.</p><p>Exemple, Lehman Brothers, 639 milliards de dollars d'actifs en 2008, liés aux subprimes, des crédits immobiliers à des ménages peu solvables. Elle fait faillite le 15 septembre, l'État ne la sauve pas, et les banques n'osent plus se prêter entre elles.</p><p class="pass">Donc qui surveille tout ça ? Sofian.</p><p class="sl" data-i="2"><b>Slide 6 · Micro et macroprudentiel</b></p><p>Ces autorités regardent la solidité des banques de deux façons. « Prudentiel » veut dire « qui vise la sécurité ». Micro, c'est une banque prise seule, par un contrôle technique de la BCE et de l'ACPR. Macro, c'est le système entier, par le HCSF, car une banque peut être solide seule alors que le système est fragile.</p><p>Deux outils macro : le coussin contracyclique, à 1 % depuis janvier 2024, qui demande plus de capital quand le crédit s'emballe, et un taux d'effort limité à 35 % pour le crédit immobilier.</p><p class="pass">Le premier outil, ce sont les fonds propres : Sofian.</p><p class="sl" data-i="3"><b>Slide 8 · Ce que Bâle III exige</b></p><p>Cela vient des accords de Bâle : Bâle I en 1988, à 8 % des actifs pondérés, c'est-à-dire que chaque crédit compte selon son risque, Bâle II en 2004, puis Bâle III en 2010, finalisé en 2017, parce que 2008 a montré que ça ne suffisait pas.</p><p>Bâle III mesure le CET1, le capital de meilleure qualité, celui qui absorbe vraiment les pertes : 4,5 %, plus un coussin de conservation de 2,5 %, soit 7 %. Si la banque entame le coussin, elle n'est pas fermée mais limitée, par exemple sur les dividendes. Le total des fonds propres reste à 8 %, et 10,5 % avec le coussin.</p><p>S'ajoute un ratio de levier à 3 %, un filet de sécurité sans pondération. Ces 7 % ne sont pas l'exigence réelle, le superviseur peut demander plus.</p><p class="pass">Mais une banque solide peut quand même tomber : Sofian vous explique pourquoi.</p><p class="sl" data-i="4"><b>Slide 10 · Des banques mieux capitalisées</b></p><p>Depuis 2008, trois réponses : Bâle III dans le monde, Dodd-Frank aux États-Unis, avec la règle Volcker et des tests de résistance, et en Europe la supervision unique puis le bail-in du CRU, qui fait payer d'abord les actionnaires et les créanciers, pas les contribuables.</p><p>Les banques sont-elles plus solides ? Le CET1 moyen de l'Union européenne passe de 12,5 % fin 2014 à 16,1 % en juin 2026, soit 3,6 points de plus, un calcul de notre part. Les 7 % sont un socle, car les superviseurs ajoutent des exigences propres à chaque banque.</p><p>Prudence : plus de capital ne prouve pas que Bâle III en est la seule cause, ni comment les banques résistent à un vrai choc.</p><p class="pass">C'est ce que mars 2023 nous a montré : Sofian.</p><p class="sl" data-i="5"><b>Slide 12 · Ce que les règles ne couvraient pas</b></p><p>SVB n'était pas dans le cadre complet : en 2018, aux États-Unis, le seuil des règles renforcées est passé de 50 à 250 milliards de dollars, et avec 209 milliards elle était dessous, sans LCR ni tests de résistance. Elle avait un risque de taux, environ 15 milliards de pertes latentes sur ses obligations, c'est-à-dire sur le papier. Et 94 % de ses dépôts n'étaient pas assurés : 85 % ont été demandés en deux jours, bien plus vite que les 30 jours du LCR.</p><p>Credit Suisse, c'est l'inverse. Elle respectait les règles, 14,1 % de CET1, mais les dépôts ont fui. Exigences respectées, dit le régulateur suisse, mais pas suffisantes face à la perte de confiance. Bâle III mesure la solidité, pas la confiance.</p><p class="pass">Et où en sont ces règles aujourd'hui ? Sofian.</p><p class="sl" data-i="6"><b>Slide 14 · Notre réponse</b></p><p>Notre réponse : les banques sont plus solides, mais pas invulnérables.</p><p>Oui, elles sont mieux capitalisées, le CET1 passe de 12,5 % à 16,1 %, et le Comité de Bâle juge que Bâle III a limité la crise de 2023, même si personne ne peut prouver ce qui serait arrivé sans lui. Mais il y a des trous : SVB hors du cadre complet, Credit Suisse aux normes mais sans la confiance. Et la crise a aussi été contenue par des sauvetages publics, on retrouve l'aléa moral et l'externalité du début.</p><p>Il faut donc compléter : appliquer les règles partout, mieux contrôler le risque de taux, regarder la finance hors banques, comme les fonds spéculatifs, 13 000 milliards de dollars selon le FMI. Bâle III est une condition nécessaire, mais pas suffisante.</p><p class="pass">Sofian vous dit d'où viennent nos chiffres.</p><p class="sl" data-i="7"><b>Slide 16 · Merci de votre attention</b></p><p>Merci de votre attention. Nous sommes à votre disposition pour vos questions.</p></article></section></main>
+<script>
+const m=document.getElementById('m');
+const arts=[...document.querySelectorAll('article')];
+function clean(a){const c=a.cloneNode(true);c.querySelectorAll('.btn,.tr').forEach(x=>x.remove());return c.innerHTML}
+function ajouterBoutons(a){
+  a.querySelectorAll('p[data-t]').forEach(p=>{
+    if(p.querySelector('.btn'))return;
+    const b=document.createElement('span');b.className='btn';b.contentEditable='false';b.textContent='FR';
+    b.addEventListener('mousedown',e=>e.preventDefault());
+    b.addEventListener('click',()=>{
+      const ex=p.nextElementSibling;
+      if(ex&&ex.classList.contains('tr')){ex.remove();b.classList.remove('on');return}
+      const d=document.createElement('div');d.className='tr';d.contentEditable='false';
+      p.dataset.t.split('|').forEach(l=>{const r=document.createElement('div');r.textContent=l;d.appendChild(r)});
+      p.after(d);b.classList.add('on');
+    });
+    p.prepend(b);
+  });
+}
+arts.forEach((a,i)=>{
+  const orig=[...a.querySelectorAll('p')].map(p=>p.dataset.t||'');
+  a.contentEditable='true';a.spellcheck=false;
+  const k=a.dataset.k||(i===0?'textes-oraux-0c':'textes-oraux-'+i), v=localStorage.getItem(k);
+  if(v){a.innerHTML=v.replace(/Buenos tardes/g,'Buenas tardes');if(a.closest('section').lang==='en')a.querySelectorAll('p').forEach(p=>p.removeAttribute('data-t'));a.querySelectorAll('p').forEach((p,j)=>{if(!p.dataset.t&&orig[j])p.dataset.t=orig[j]})}
+  ajouterBoutons(a);
+  a.addEventListener('input',()=>{localStorage.setItem(k,clean(a));ajouterBoutons(a)});
+  a.addEventListener('paste',e=>{e.preventDefault();document.execCommand('insertText',false,e.clipboardData.getData('text/plain'))});
+});
+addEventListener('keydown',e=>{
+  const free=document.activeElement===document.body||e.altKey;
+  if(!free)return;
+  if(e.key==='ArrowRight')m.scrollBy({left:innerWidth});
+  if(e.key==='ArrowLeft')m.scrollBy({left:-innerWidth});
+});
+
+document.querySelectorAll('section.duo').forEach(sec=>{
+  const sep=sec.querySelector('.sep'),key='textes-oraux-duo',sv=localStorage.getItem(key);
+  if(sv)sec.style.setProperty('--w',sv);
+  sep.addEventListener('pointerdown',e=>{sep.setPointerCapture(e.pointerId);sep.classList.add('on');document.body.classList.add('drag');e.preventDefault()});
+  sep.addEventListener('pointermove',e=>{
+    if(!sep.hasPointerCapture(e.pointerId))return;
+    const r=sec.getBoundingClientRect(),pad=parseFloat(getComputedStyle(sec).paddingLeft);
+    const w=Math.min(Math.max(e.clientX-r.left-pad-7,140),r.width-pad*2-14-260);
+    sec.style.setProperty('--w',w+'px');
+  });
+  const fin=e=>{sep.classList.remove('on');document.body.classList.remove('drag');const v=sec.style.getPropertyValue('--w');if(v)localStorage.setItem(key,v)};
+  sep.addEventListener('pointerup',fin);sep.addEventListener('pointercancel',fin);
+  sep.addEventListener('dblclick',()=>{sec.style.removeProperty('--w');localStorage.removeItem(key)});
+});
+
+(function(){
+  document.querySelectorAll('.stage').forEach(st=>{
+    const imgs=st.dataset.imgs.split(','),img=st.querySelector('img');let i=0;
+    const show=n=>{i=(n+imgs.length)%imgs.length;img.src=imgs[i]};
+    const sec=st.closest('section'),bl=()=>[...sec.querySelectorAll('.sl')];
+    const aller=n=>{show(n);const b=bl()[i];if(b)sec.scrollTo({top:b.offsetTop-sec.offsetTop-20,behavior:'smooth'})};
+    st.querySelector('.prev').onclick=()=>aller(i-1);
+    st.querySelector('.next').onclick=()=>aller(i+1);
+    img.onclick=()=>aller(i+1);
+    sec.addEventListener('click',e=>{const b=e.target.closest('.sl');if(b)show(+b.dataset.i)});
+    sec.addEventListener('scroll',()=>{const y=sec.scrollTop+sec.clientHeight*.3;let k=-1;bl().forEach((b,j)=>{if(b.offsetTop-sec.offsetTop<=y)k=j});if(k>=0&&k!==i)show(k)});
+  });
+  document.querySelectorAll('.chrono').forEach(c=>{
+    const t=c.querySelector('span'),go=c.querySelector('.go'),bar=c.querySelector('.bar i'),CIBLE=+c.dataset.cible*1000;
+    let acc=0,t0=0,timer=null;
+    const fmt=ms=>{const s=Math.floor(ms/1000);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+    const tick=()=>{const ms=acc+(timer?performance.now()-t0:0);t.textContent=fmt(ms);bar.style.width=Math.min(ms/CIBLE*100,100)+'%';bar.classList.toggle('over',ms>CIBLE)};
+    go.onclick=()=>{
+      if(timer){acc+=performance.now()-t0;clearInterval(timer);timer=null;go.textContent='Reprendre';go.classList.remove('on');t.classList.remove('run')}
+      else{t0=performance.now();timer=setInterval(tick,200);go.textContent='Pause';go.classList.add('on');t.classList.add('run')}
+      tick();
+    };
+    c.querySelector('.rs').onclick=()=>{clearInterval(timer);timer=null;acc=0;go.textContent='Démarrer';go.classList.remove('on');t.classList.remove('run');t.textContent='0:00';bar.style.width='0';bar.classList.remove('over')};
+  });
+})();
+(function(){
+  const K='textes-oraux-fs',r=document.documentElement;
+  document.querySelectorAll('section.duo .col').forEach(c=>{const d=document.createElement('div');d.className='taille';d.innerHTML='<button class="fsm">A−</button><span class="fsv"></span><button class="fsp">A+</button>';c.appendChild(d)});
+  let fs=+localStorage.getItem(K)||0;
+  const appl=()=>{if(fs)r.style.setProperty('--fs',fs+'px');else r.style.removeProperty('--fs');document.querySelectorAll('.fsv').forEach(v=>v.textContent=fs?fs+' px':'auto')};
+  const cur=()=>fs||Math.round(parseFloat(getComputedStyle(document.querySelector('article')).fontSize));
+  const pas=d=>{fs=Math.max(20,Math.min(140,cur()+d));localStorage.setItem(K,fs);appl()};
+  document.querySelectorAll('.taille button').forEach(b=>{b.addEventListener('mousedown',e=>e.preventDefault());b.onclick=()=>pas(b.classList.contains('fsp')?4:-4)});
+  document.querySelectorAll('.fsv').forEach(v=>v.addEventListener('dblclick',()=>{fs=0;localStorage.removeItem(K);appl()}));
+  appl();
+})();
+</script></body></html>
